@@ -1,0 +1,30 @@
+{
+  "name": "agent-payments-dashboard",
+  "version": "1.0.0",
+  "description": "First public indexer and analytics explorer for x402 / MPP agent payments on Stellar",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "setup": "npm run deploy:all && npm run seed",
+    "deploy:all": "tsx src/seed/deploy.ts",
+    "seed": "tsx src/seed/seed.ts",
+    "index": "tsx src/indexer/main.ts",
+    "serve": "tsx src/api/server.ts",
+    "start": "npm run index && npm run serve",
+    "test": "vitest run",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.11.1",
+    "express": "^5.3.0",
+    "stellar-sdk": "^13.3.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/express": "^5.0.2",
+    "@types/node": "^22",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.7"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "network": "testnet",
+  "deployedAt": "2026-12-26T03:21:12.934Z",
+  "x402ContractId": "CCS2VY3NOWFYXOLUEIC67XQNJVIY6JN4MR22XABIZUXZXLFWIIGMUZI4",
+  "demoTokenContractId": "CBSLNOD3OCRM43K2XJB2T475OPIURJ3EXYLOPXLKQX2BF7YEHU4OL3JT",
+  "demoTokenAsset": "DEMOX402:GAFBELLK3HVA245OHNXU65WTXYFQKWCJWP5VRBVWA5ZCCCNKXAU3PZJL",
+  "issuerAddress": "GAFBELLK3HVA245OHNXU65WTXYFQKWCJWP5VRBVWA5ZCCCNKXAU3PZJL",
+  "agentAccounts": [
+    "agent-x402",
+    "agent-x402-2",
+    "agent-x402-3"
+  ],
+  "merchantAccounts": [
+    "merchant-x402",
+    "merchant-x402-b",
+    "merchant-x402-c"
+  ]
+}
