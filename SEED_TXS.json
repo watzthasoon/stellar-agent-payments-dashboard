@@ -1,0 +1,300 @@
+{
+  "payments": [
+    {
+      "txHash": "122647c39635ef6cdab49b5e8c932612aba6fe4cb994a72a7f6dacda6949f9dd",
+      "payer": "GA25LM3MRFDJG33NK3TEOW4PVLHIJBW3LCS2N5EZZJJM4P4YJM6AWZGW",
+      "merchant": "GC7NMVJJ3JRDIB3JZATJ2ZRGWHKV4X6WYWC53GZWC7AMLK4GE3BTQQ2W",
+      "amountRaw": "179678891",
+      "service": "api/tts",
+      "nonce": null
+    },
+    {
+      "txHash": "83b025c8ae0a589e8d13401eff886d4e9b02b756b08e8cc53b386ae531bbea7f",
+      "payer": "GANPJ2ERRVBA2D4VVAXRV2JTQIBJEB3V54NRTY4CHAKTHG3RUTPUMJOX",
+      "merchant": "GAFBELLK3HVA245OHNXU65WTXYFQKWCJWP5VRBVWA5ZCCCNKXAU3PZJL",
+      "amountRaw": "254258220",
+      "service": "api/embeddings",
+      "nonce": null
+    },
+    {
+      "txHash": "00ffb8ebe3d25684ab2443a90ec79c0fa838a644ca1c4c4af207eb0a4441575f",
+      "payer": "GDRV5ANN7CL2E2XX7QRI6NHYQ5PKY7AKVGFNYZI6QJN7RTSZOWBPVQUA",
+      "merchant": "GAVRB7IHNESGR74RUWWXBRR7MTPW3CMY3AHUULK7QPEBWJPWYQQ3WSAH",
+      "amountRaw": "69082324",
+      "service": "api/embeddings",
+      "nonce": null
+    },
+    {
+      "txHash": "569fdf7236385658e8bfb84f543c0525cff635a9cc5b2fd795c82a7d459db276",
+      "payer": "GANPJ2ERRVBA2D4VVAXRV2JTQIBJEB3V54NRTY4CHAKTHG3RUTPUMJOX",
+      "merchant": "GAVRB7IHNESGR74RUWWXBRR7MTPW3CMY3AHUULK7QPEBWJPWYQQ3WSAH",
+      "amountRaw": "214938198",
+      "service": "tools/search",
+      "nonce": null
+    },
+    {
+      "txHash": "4252cb798037cea115cf8aa8639991ea2a8ef26dfe92bd630ada6a862037e662",
+      "payer": "GA25LM3MRFDJG33NK3TEOW4PVLHIJBW3LCS2N5EZZJJM4P4YJM6AWZGW",
+      "merchant": "GAFBELLK3HVA245OHNXU65WTXYFQKWCJWP5VRBVWA5ZCCCNKXAU3PZJL",
+      "amountRaw": "16372238",
+      "service": "tools/search",
+      "nonce": null
+    },
+    {
+      "txHash": "e38247f7a748962fcc4b404f2c1ef7e47ca791aabd46d31f1efa26f04b81f73c",
+      "payer": "GA25LM3MRFDJG33NK3TEOW4PVLHIJBW3LCS2N5EZZJJM4P4YJM6AWZGW",
+      "merchant": "GC7NMVJJ3JRDIB3JZATJ2ZRGWHKV4X6WYWC53GZWC7AMLK4GE3BTQQ2W",
+      "amountRaw": "72261077",
+      "service": "api/llm-inference",
+      "nonce": null
+    },
+    {
+      "txHash": "0b96f93b93be04547a274bc3023f51a10f04d8c4900594d5623cdeb904b55731",
+      "payer": "GA25LM3MRFDJG33NK3TEOW4PVLHIJBW3LCS2N5EZZJJM4P4YJM6AWZGW",
+      "merchant": "GAVRB7IHNESGR74RUWWXBRR7MTPW3CMY3AHUULK7QPEBWJPWYQQ3WSAH",
+      "amountRaw": "134154741",
+      "service": "api/embeddings",
+      "nonce": null
+    },
+    {
+      "txHash": "6bdfd0b44265826e052587368c8be73cdafddeaaefcf34f6a937d788b2c2047e",
+      "payer": "GDRV5ANN7CL2E2XX7QRI6NHYQ5PKY7AKVGFNYZI6QJN7RTSZOWBPVQUA",
+      "merchant": "GAVRB7IHNESGR74RUWWXBRR7MTPW3CMY3AHUULK7QPEBWJPWYQQ3WSAH",
+      "amountRaw": "62498455",
+      "service": "tools/search",
+      "nonce": null
+    },
+    {
+      "txHash": "d7c78e8f891223fdb22261610f8e53305040c0096331104250f959b6b1b7558e",
+      "payer": "GDRV5ANN7CL2E2XX7QRI6NHYQ5PKY7AKVGFNYZI6QJN7RTSZOWBPVQUA",
+      "merchant": "GC7NMVJJ3JRDIB3JZATJ2ZRGWHKV4X6WYWC53GZWC7AMLK4GE3BTQQ2W",
+      "amountRaw": "39868329",
+      "service": "api/tts",
+      "nonce": null
+    },
+    {
+      "txHash": "8653c2e5d733e42486f9659af13b0b795ebc96599a480a0d76292271764a002a",
+      "payer": "GDRV5ANN7CL2E2XX7QRI6NHYQ5PKY7AKVGFNYZI6QJN7RTSZOWBPVQUA",
+      "merchant": "GAFBELLK3HVA245OHNXU65WTXYFQKWCJWP5VRBVWA5ZCCCNKXAU3PZJL",
+      "amountRaw": "127179216",
+      "service": "api/llm-inference",
+      "nonce": null
+    },
+    {
+      "txHash": "872f620d02712a2f93abc9e5a25e2ac83cab6d958d0c13bdd63ffced27385b75",
+      "payer": "GANPJ2ERRVBA2D4VVAXRV2JTQIBJEB3V54NRTY4CHAKTHG3RUTPUMJOX",
+      "merchant": "GAFBELLK3HVA245OHNXU65WTXYFQKWCJWP5VRBVWA5ZCCCNKXAU3PZJL",
+      "amountRaw": "65228049",
+      "service": "api/tts",
+      "nonce": null
+    },
+    {
+      "txHash": "6a5c61ce75b72c8bd06abe119943125a0da7ac6a89dff7589ecc14930f53188c",
+      "payer": "GDRV5ANN7CL2E2XX7QRI6NHYQ5PKY7AKVGFNYZI6QJN7RTSZOWBPVQUA",
+      "merchant": "GC7NMVJJ3JRDIB3JZATJ2ZRGWHKV4X6WYWC53GZWC7AMLK4GE3BTQQ2W",
+      "amountRaw": "27203236",
+      "service": "scrape/web",
+      "nonce": null
+    },
+    {
+      "txHash": "eaf199a2978733e377e4794a4d14e326444c90cdb05467476e367115cb4568d8",
+      "payer": "GANPJ2ERRVBA2D4VVAXRV2JTQIBJEB3V54NRTY4CHAKTHG3RUTPUMJOX",
+      "merchant": "GAVRB7IHNESGR74RUWWXBRR7MTPW3CMY3AHUULK7QPEBWJPWYQQ3WSAH",
+      "amountRaw": "110511523",
+      "service": "api/gpt-4o",
+      "nonce": null
+    },
+    {
+      "txHash": "a781913614102ae5b2920ba7eafa7dc5013b32ad08e5bdfd4a8e4d0ab7f89c07",
+      "payer": "GA25LM3MRFDJG33NK3TEOW4PVLHIJBW3LCS2N5EZZJJM4P4YJM6AWZGW",
+      "merchant": "GAVRB7IHNESGR74RUWWXBRR7MTPW3CMY3AHUULK7QPEBWJPWYQQ3WSAH",
+      "amountRaw": "99928026",
+      "service": "data/weather",
+      "nonce": null
+    },
+    {
+      "txHash": "a3dcebda212d1f5137acf21d9046cd36bd32297eee72a4e2aaa3065c4f099b96",
+      "payer": "GDRV5ANN7CL2E2XX7QRI6NHYQ5PKY7AKVGFNYZI6QJN7RTSZOWBPVQUA",
+      "merchant": "GC7NMVJJ3JRDIB3JZATJ2ZRGWHKV4X6WYWC53GZWC7AMLK4GE3BTQQ2W",
+      "amountRaw": "47734622",
+      "service": "tools/search",
+      "nonce": null
+    },
+    {
+      "txHash": "c3c1dd465194f63741deb8af0f44a82d95fc52bbd6eb1ee6566d745b50d27d49",
+      "payer": "GDRV5ANN7CL2E2XX7QRI6NHYQ5PKY7AKVGFNYZI6QJN7RTSZOWBPVQUA",
+      "merchant": "GC7NMVJJ3JRDIB3JZATJ2ZRGWHKV4X6WYWC53GZWC7AMLK4GE3BTQQ2W",
+      "amountRaw": "162174199",
+      "service": "tools/search",
+      "nonce": null
+    },
+    {
+      "txHash": "a0b4eb09b2d7b9765ac4c243b331379a6964521321bcb44d4484ac5e7e8c137f",
+      "payer": "GA25LM3MRFDJG33NK3TEOW4PVLHIJBW3LCS2N5EZZJJM4P4YJM6AWZGW",
+      "merchant": "GC7NMVJJ3JRDIB3JZATJ2ZRGWHKV4X6WYWC53GZWC7AMLK4GE3BTQQ2W",
+      "amountRaw": "7827264",
+      "service": "api/gpt-4o",
+      "nonce": null
+    },
+    {
+      "txHash": "698f2fbf80871e6d8a19caff38c3d91f163501edb2c3207bcb90c5c4d7be01d1",
+      "payer": "GANPJ2ERRVBA2D4VVAXRV2JTQIBJEB3V54NRTY4CHAKTHG3RUTPUMJOX",
+      "merchant": "GC7NMVJJ3JRDIB3JZATJ2ZRGWHKV4X6WYWC53GZWC7AMLK4GE3BTQQ2W",
+      "amountRaw": "251990829",
+      "service": "api/embeddings",
+      "nonce": null
+    },
+    {
+      "txHash": "634bc319afa9220c11b21e30d1680a628a4136a8418db7494691eadb5782eb0e",
+      "payer": "GA25LM3MRFDJG33NK3TEOW4PVLHIJBW3LCS2N5EZZJJM4P4YJM6AWZGW",
+      "merchant": "GC7NMVJJ3JRDIB3JZATJ2ZRGWHKV4X6WYWC53GZWC7AMLK4GE3BTQQ2W",
+      "amountRaw": "28996569",
+      "service": "api/llm-inference",
+      "nonce": null
+    },
+    {
+      "txHash": "b62f6a33f2b5a552aef516f41a86040c34b5b0d0b30eb064735b65cc300c8985",
+      "payer": "GDRV5ANN7CL2E2XX7QRI6NHYQ5PKY7AKVGFNYZI6QJN7RTSZOWBPVQUA",
+      "merchant": "GAVRB7IHNESGR74RUWWXBRR7MTPW3CMY3AHUULK7QPEBWJPWYQQ3WSAH",
+      "amountRaw": "200088982",
+      "service": "data/weather",
+      "nonce": null
+    },
+    {
+      "txHash": "cbe882f4196f3409f9f8cc9a2309afbecd3884e1b94f0834d7b8388351b2a620",
+      "payer": "GA25LM3MRFDJG33NK3TEOW4PVLHIJBW3LCS2N5EZZJJM4P4YJM6AWZGW",
+      "merchant": "GAVRB7IHNESGR74RUWWXBRR7MTPW3CMY3AHUULK7QPEBWJPWYQQ3WSAH",
+      "amountRaw": "37014489",
+      "service": "api/embeddings",
+      "nonce": null
+    },
+    {
+      "txHash": "7c5491dfc286aa4ea0e92cac99399e9179b3b83ffb1d621dfdd5233fcfb1d007",
+      "payer": "GA25LM3MRFDJG33NK3TEOW4PVLHIJBW3LCS2N5EZZJJM4P4YJM6AWZGW",
+      "merchant": "GAFBELLK3HVA245OHNXU65WTXYFQKWCJWP5VRBVWA5ZCCCNKXAU3PZJL",
+      "amountRaw": "90646688",
+      "service": "api/tts",
+      "nonce": null
+    },
+    {
+      "txHash": "0f8f7cbca5a952f420d2ffe005e9bcd7e5a15785e8001d8ce0f3fd0b8bd101cd",
+      "payer": "GDRV5ANN7CL2E2XX7QRI6NHYQ5PKY7AKVGFNYZI6QJN7RTSZOWBPVQUA",
+      "merchant": "GC7NMVJJ3JRDIB3JZATJ2ZRGWHKV4X6WYWC53GZWC7AMLK4GE3BTQQ2W",
+      "amountRaw": "27707052",
+      "service": "api/llm-inference",
+      "nonce": null
+    },
+    {
+      "txHash": "8473f424f369f0ce1ffcdcb156cbc66a79098661c769992915a9f647217b1c7a",
+      "payer": "GA25LM3MRFDJG33NK3TEOW4PVLHIJBW3LCS2N5EZZJJM4P4YJM6AWZGW",
+      "merchant": "GC7NMVJJ3JRDIB3JZATJ2ZRGWHKV4X6WYWC53GZWC7AMLK4GE3BTQQ2W",
+      "amountRaw": "12391214",
+      "service": "api/tts",
+      "nonce": null
+    },
+    {
+      "txHash": "5af08f05b356908c6f1c8b6437d9187fed504eacc7b16b82acccceb589ccd833",
+      "payer": "GDRV5ANN7CL2E2XX7QRI6NHYQ5PKY7AKVGFNYZI6QJN7RTSZOWBPVQUA",
+      "merchant": "GAVRB7IHNESGR74RUWWXBRR7MTPW3CMY3AHUULK7QPEBWJPWYQQ3WSAH",
+      "amountRaw": "160280590",
+      "service": "scrape/web",
+      "nonce": null
+    },
+    {
+      "txHash": "7ac05cbcb27c5d24a3d022fa572e57338a01ea24c85b9bf632292e769f4371bc",
+      "payer": "GANPJ2ERRVBA2D4VVAXRV2JTQIBJEB3V54NRTY4CHAKTHG3RUTPUMJOX",
+      "merchant": "GAFBELLK3HVA245OHNXU65WTXYFQKWCJWP5VRBVWA5ZCCCNKXAU3PZJL",
+      "amountRaw": "252686952",
+      "service": "api/embeddings",
+      "nonce": null
+    },
+    {
+      "txHash": "23f465244b7b9d26d40dbab4dda5935bf41e41a86f823aa482914ae192f946dd",
+      "payer": "GA25LM3MRFDJG33NK3TEOW4PVLHIJBW3LCS2N5EZZJJM4P4YJM6AWZGW",
+      "merchant": "GAFBELLK3HVA245OHNXU65WTXYFQKWCJWP5VRBVWA5ZCCCNKXAU3PZJL",
+      "amountRaw": "77064012",
+      "service": "api/vision",
+      "nonce": null
+    },
+    {
+      "txHash": "541b5d20de698dc34617ea2cb3a463903c9a5cb678074e4269483c95f441e21d",
+      "payer": "GDRV5ANN7CL2E2XX7QRI6NHYQ5PKY7AKVGFNYZI6QJN7RTSZOWBPVQUA",
+      "merchant": "GAVRB7IHNESGR74RUWWXBRR7MTPW3CMY3AHUULK7QPEBWJPWYQQ3WSAH",
+      "amountRaw": "21037076",
+      "service": "api/embeddings",
+      "nonce": null
+    },
+    {
+      "txHash": "e91765a9f512e520f4bcb036905b5b7827077107392ef5ba98ef831104a62bf5",
+      "payer": "GA25LM3MRFDJG33NK3TEOW4PVLHIJBW3LCS2N5EZZJJM4P4YJM6AWZGW",
+      "merchant": "GAVRB7IHNESGR74RUWWXBRR7MTPW3CMY3AHUULK7QPEBWJPWYQQ3WSAH",
+      "amountRaw": "65348689",
+      "service": "api/vision",
+      "nonce": null
+    },
+    {
+      "txHash": "d0bd39d4c573c20d57bd0fcceb6786e8d910d644d2f3911f9387651448d3ce4b",
+      "payer": "GDRV5ANN7CL2E2XX7QRI6NHYQ5PKY7AKVGFNYZI6QJN7RTSZOWBPVQUA",
+      "merchant": "GAVRB7IHNESGR74RUWWXBRR7MTPW3CMY3AHUULK7QPEBWJPWYQQ3WSAH",
+      "amountRaw": "12959164",
+      "service": "api/gpt-4o",
+      "nonce": null
+    },
+    {
+      "txHash": "3748fb8c27ad928eb4912b9e4c6debca8388a9e455a8feac6eb504cba758aa26",
+      "payer": "GDRV5ANN7CL2E2XX7QRI6NHYQ5PKY7AKVGFNYZI6QJN7RTSZOWBPVQUA",
+      "merchant": "GAFBELLK3HVA245OHNXU65WTXYFQKWCJWP5VRBVWA5ZCCCNKXAU3PZJL",
+      "amountRaw": "39649074",
+      "service": "api/tts",
+      "nonce": null
+    },
+    {
+      "txHash": "7ff88f862f35dd9de4651109b9bdb87e6e3cf18d5befd6e91e268752cab0432a",
+      "payer": "GDRV5ANN7CL2E2XX7QRI6NHYQ5PKY7AKVGFNYZI6QJN7RTSZOWBPVQUA",
+      "merchant": "GC7NMVJJ3JRDIB3JZATJ2ZRGWHKV4X6WYWC53GZWC7AMLK4GE3BTQQ2W",
+      "amountRaw": "30167264",
+      "service": "api/llm-inference",
+      "nonce": null
+    },
+    {
+      "txHash": "d0fc6c265a71ae88b2b16a509242600d9730335b872b045cf28eab02b3d90d8e",
+      "payer": "GANPJ2ERRVBA2D4VVAXRV2JTQIBJEB3V54NRTY4CHAKTHG3RUTPUMJOX",
+      "merchant": "GAFBELLK3HVA245OHNXU65WTXYFQKWCJWP5VRBVWA5ZCCCNKXAU3PZJL",
+      "amountRaw": "77576045",
+      "service": "api/vision",
+      "nonce": null
+    },
+    {
+      "txHash": "cf77f5f82f7009e6319c7d98beb6f171867672cce5192182b4bb49fb63e32dc0",
+      "payer": "GDRV5ANN7CL2E2XX7QRI6NHYQ5PKY7AKVGFNYZI6QJN7RTSZOWBPVQUA",
+      "merchant": "GAVRB7IHNESGR74RUWWXBRR7MTPW3CMY3AHUULK7QPEBWJPWYQQ3WSAH",
+      "amountRaw": "80803853",
+      "service": "api/gpt-4o",
+      "nonce": null
+    },
+    {
+      "txHash": "8500850386a352e3bc8703f30d5ee514c4f80a66d1b2072f8b745fb5e1cb8b07",
+      "payer": "GANPJ2ERRVBA2D4VVAXRV2JTQIBJEB3V54NRTY4CHAKTHG3RUTPUMJOX",
+      "merchant": "GC7NMVJJ3JRDIB3JZATJ2ZRGWHKV4X6WYWC53GZWC7AMLK4GE3BTQQ2W",
+      "amountRaw": "35935555",
+      "service": "scrape/web",
+      "nonce": null
+    },
+    {
+      "txHash": "67f038f9c6f980a05e001d2fe6ae04a29650f87415d816bbcf51a2ddf3c124ef",
+      "payer": "GANPJ2ERRVBA2D4VVAXRV2JTQIBJEB3V54NRTY4CHAKTHG3RUTPUMJOX",
+      "merchant": "GC7NMVJJ3JRDIB3JZATJ2ZRGWHKV4X6WYWC53GZWC7AMLK4GE3BTQQ2W",
+      "amountRaw": "212401014",
+      "service": "api/llm-inference",
+      "nonce": null
+    },
+    {
+      "txHash": "bdf9c1692d0704328d9ad3a19867ca2e33039ebe3fc3eeb8f218a5e73c771412",
+      "payer": "GANPJ2ERRVBA2D4VVAXRV2JTQIBJEB3V54NRTY4CHAKTHG3RUTPUMJOX",
+      "merchant": "GC7NMVJJ3JRDIB3JZATJ2ZRGWHKV4X6WYWC53GZWC7AMLK4GE3BTQQ2W",
+      "amountRaw": "173802440",
+      "service": "api/embeddings",
+      "nonce": null
+    }
+  ]
+}

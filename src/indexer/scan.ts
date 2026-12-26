@@ -35,6 +35,7 @@ export async function scanRpc(
   onBatch: (records: PaymentRecord[], cursor: number) => Promise<"stop" | "continue">,
 ): Promise<ScanCursor | null> {
   let cursor = startLedger;
+  const seen = new Set<string>();
   for (let i = 0; i < 10000; i++) {
     const res = await rpcCall<{
       transactions: RpcTx[];
@@ -44,21 +45,38 @@ export async function scanRpc(
     if (!res || !res.transactions) return null;
 
     const records: PaymentRecord[] = [];
+    // Token contract ids -> metadata (demo token + known stables).
+    const tokenMetaById: Record<string, TokenMeta> = {
+      ...(config.tokens.USDC ? { [config.tokens.USDC.toUpperCase()]: TOKEN_REGISTRY.USDC! } : {}),
+      ...(config.tokens.USDT0 ? { [config.tokens.USDT0.toUpperCase()]: TOKEN_REGISTRY.USDT0! } : {}),
+      ...(config.tokens.EURC ? { [config.tokens.EURC.toUpperCase()]: TOKEN_REGISTRY.EURC! } : {}),
+      ...(config.demoTokenContractId
+        ? { [config.demoTokenContractId.toUpperCase()]: TOKEN_REGISTRY.DEMOX402! }
+        : {}),
+    };
     for (const tx of res.transactions) {
       const flat: string[] = (tx.events?.contractEventsXdr ?? []).flat();
       records.push(
-        ...decodeRpcTransaction(tx, flat, config.x402ContractId, TOKEN_REGISTRY as Record<string, TokenMeta>, config.network),
+        ...decodeRpcTransaction(tx, flat, config.x402ContractId, tokenMetaById, config.network),
       );
     }
     const action = await onBatch(records, res.latestLedger);
     if (action === "stop") return { latestLedger: res.latestLedger, cursor };
-
-    cursor = Number(res.cursor);
-    if (res.transactions.length === 0) {
-      // caught up to latest — return latest cursor so the caller can poll
-      return { latestLedger: res.latestLedger, cursor };
+    // getTransactions pages by startLedger (cursor token is not accepted back);
+    // advance to the ledger after the last transaction in this page. When the
+    // page hit the limit, re-scan the same ledger to catch the remainder —
+    // dedupe by txHash prevents re-insertion, and a fully-seen page advances.
+    const txs = res.transactions;
+    if (txs.length === 0) return { latestLedger: res.latestLedger, cursor: res.latestLedger };
+    const lastLedger = txs[txs.length - 1]!.ledger;
+    const allSeen = txs.every((t) => seen.has(t.txHash));
+    for (const t of txs) seen.add(t.txHash);
+    const nextStart = lastLedger + (allSeen || txs.length < PAGE_LIMIT ? 1 : 0);
+    if (nextStart > res.latestLedger) {
+      return { latestLedger: res.latestLedger, cursor: nextStart }; // caught up
     }
-    await new Promise((r) => setTimeout(r, 250));
+    cursor = nextStart;
+    await new Promise((r) => setTimeout(r, 100));
   }
   return null;
 }

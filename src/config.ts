@@ -37,6 +37,7 @@ export const config = {
   horizonUrl: process.env.X402_HORIZON_URL ?? defaults[network].horizon,
   /** Known demo contract; indexer scans it for x402_payment events. */
   x402ContractId: process.env.X402_CONTRACT_ID ?? deployment.x402ContractId ?? "",
+  demoTokenContractId: deployment.demoTokenContractId ?? "",
   /** First ledger to scan from (defaults to a recent window on each network). */
   startLedger: process.env.X402_START_LEDGER ? Number(process.env.X402_START_LEDGER) : null,
   dbPath: process.env.X402_DB_PATH ?? "./data/payments.sqlite",

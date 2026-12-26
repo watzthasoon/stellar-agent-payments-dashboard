@@ -13,16 +13,15 @@
  *     a USDC/USDT0/EURC payment operation and a text memo `x402:<service>`.
  */
 import {
-  readContractEvent,
-  SCV,
-  type ScValParsed,
-} from "./xdrReader.js";
+  decodeContractEvent,
+  type ScVal,
+} from "./sdkXdr.js";
 import type { PaymentRecord } from "../types.js";
 
 export interface TokenMeta {
   symbol: string;
   decimals: number;
-  /** true when priced 1:1 against USD (or EUR treated as USD for simplicity) */
+  /** true when priced 1:1 against USD (EURC treated as USD for simplicity) */
   stable: boolean;
 }
 
@@ -49,38 +48,34 @@ export function formatAmount(raw: bigint, decimals: number): string {
   return decimals === 0 ? whole.toString() : `${whole}.${frac}`;
 }
 
-function isString(v: ScValParsed | undefined): v is ScValParsed & { value: string } {
-  return !!v && (v.type === SCV.STRING || v.type === SCV.SYMBOL);
+function isString(v: ScVal | undefined): v is { type: "string"; value: string } {
+  return !!v && v.type === "string";
 }
-function isAddress(v: ScValParsed | undefined): v is ScValParsed & { value: string } {
-  return !!v && v.type === SCV.ADDRESS && typeof v.value === "string";
+function isAddress(v: ScVal | undefined): v is { type: "address"; value: string } {
+  return !!v && v.type === "address";
 }
-function isU64(v: ScValParsed | undefined): v is ScValParsed & { value: bigint } {
-  return !!v && v.type === SCV.U64 && typeof v.value === "bigint";
+function isU64(v: ScVal | undefined): v is { type: "u64"; value: bigint } {
+  return !!v && v.type === "u64" && typeof v.value === "bigint";
 }
 
 /** Decode a base64 ContractEvent; returns null when it is not an x402 payment. */
 export function decodeX402Event(eventXdrBase64: string): DecodedContractPayment | null {
-  let ev;
-  try {
-    ev = readContractEvent(eventXdrBase64);
-  } catch {
-    return null;
-  }
-  if (ev.eventType !== 1) return null; // CONTRACT
-  const [first, merchantTopic] = ev.topics;
+  const ev = decodeContractEvent(eventXdrBase64);
+  if (!ev || ev.eventType !== "contract") return null;
+  const first = ev.topics[0];
   if (!isString(first) || first.value !== "x402_payment") return null;
+  const merchantTopic = ev.topics[1];
   if (!isAddress(merchantTopic)) return null;
   const [payer, token, amount, service, nonce] = ev.data;
   if (!isAddress(payer) || !isAddress(token)) return null;
-  if (!amount || amount.type !== SCV.I128) return null;
+  if (!amount || amount.type !== "i128") return null;
   if (!isString(service) || !isU64(nonce)) return null;
-  if ((amount.value as bigint) < 0n) return null;
+  if (amount.value < 0n) return null;
   return {
     payer: payer.value,
     merchant: merchantTopic.value,
     tokenAddress: token.value,
-    amountRaw: amount.value as bigint,
+    amountRaw: amount.value,
     service: service.value,
     nonce: Number(nonce.value),
   };
@@ -166,7 +161,7 @@ export const ASSET_REGISTRY: Record<string, TokenMeta> = {
 };
 
 /**
- * Aggregate: convert one Soroban RPC transaction JSON into 0..n PaymentRecords.
+ * Convert one Soroban RPC transaction JSON into 0..n PaymentRecords.
  * tokenMetaById maps a token contract id (uppercase) to its metadata.
  */
 export function decodeRpcTransaction(

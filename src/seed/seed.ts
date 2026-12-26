@@ -39,10 +39,19 @@ interface SeededPayment {
 
 /** Latest tx hash for an account on Horizon (assumes sequential invocations). */
 function latestTxHash(account: string): string {
-  const res = JSON.parse(
-    sh(`curl -s "${"https://horizon-testnet.stellar.org"}/accounts/${account}/transactions?order=desc&limit=1"`),
-  ) as { _embedded: { records: { id: string }[] } };
-  return res._embedded.records[0]?.id ?? "";
+  for (let attempt = 0; attempt < 10; attempt++) {
+    const res = JSON.parse(
+      sh(
+        `curl -s "${"https://horizon-testnet.stellar.org"}/accounts/${account}/transactions?order=desc&limit=1"`,
+      ),
+    ) as { _embedded: { records: { id: string; created_at: string }[] } };
+    const rec = res._embedded.records[0];
+    // Horizon indexing can lag behind the RPC submission by a second or two;
+    // only accept a tx created after we submitted (retry otherwise).
+    if (rec && Date.now() - new Date(rec.created_at).getTime() < 120_000) return rec.id;
+    execSync("sleep 2");
+  }
+  return "";
 }
 
 async function main(): Promise<void> {
