@@ -15,9 +15,10 @@ AI agents are starting to pay each other and online services on-chain — via th
 | Artifact | Value |
 |---|---|
 | Network | Stellar **testnet** (indexer is mainnet-compatible; flip `X402_NETWORK=mainnet`) |
-| Demo x402 contract | see `DEPLOYMENT.md` |
-| Demo token (DEMOX402 SAC) | see `DEPLOYMENT.md` |
-| Sample tx hashes | see `DEPLOYMENT.md` / `SEED_TXS.json` |
+| Demo x402 contract | `CCS2VY3NOWFYXOLUEIC67XQNJVIY6JN4MR22XABIZUXZXLFWIIGMUZI4` |
+| Demo token (DEMOX402 SAC) | `CBSLNOD3OCRM43K2XJB2T475OPIURJ3EXYLOPXLKQX2BF7YEHU4OL3JT` |
+| Demo token issuer | `GAFBELLK3HVA245OHNXU65WTXYFQKWCJWP5VRBVWA5ZCCCNKXAU3PZJL` |
+| Sample tx | `122647c39635ef6cdab49b5e8c932612aba6fe4cb994a72a7f6dacda6949f9dd` (more in `DEPLOYMENT.md` / `SEED_TXS.json`) |
 
 ## How to run (one command)
 

@@ -1,8 +1,14 @@
 # Agent / judge quickstart
 
-One command (first run seeds demo payments, indexes them, serves dashboard):
+One command (indexes the pre-deployed testnet contracts, serves dashboard; no Rust/Stellar CLI needed):
 
-    npm run setup && npm run start
+    npm install && npm start
+
+Full pipeline from scratch (deploy contracts + seed demo payments; needs Stellar CLI v30 + Rust):
+
+    npm install
+    npm run setup
+    npm start
 
 - `npm run deploy:all` — deploy the demo x402 contract + demo token to Stellar testnet (needs network; ~1 min)
 - `npm run seed` — generate real on-chain payments through the deployed contract
